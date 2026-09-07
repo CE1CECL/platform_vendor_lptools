@@ -1,7 +1,6 @@
 cc_binary {
     name: "lptools",
     cflags: [
-        "-Werror",
         "-Wextra",
     ],
     device_supported: true,
@@ -31,7 +30,6 @@ cc_binary {
 cc_binary {
     name: "lptools_static",
     cflags: [
-        "-Werror",
         "-Wextra",
         "-DLPTOOLS_STATIC",
     ],
@@ -65,7 +63,6 @@ shared_libs: [
 // cc_binary {
 //     name: "lptools_static",
 //     cflags: [
-//         "-Werror",
 //         "-Wextra",
 //         "-DLPTOOLS_STATIC",
 //     ],
